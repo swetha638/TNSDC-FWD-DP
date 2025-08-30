@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Swetha S - Portfolio</title>
+    <!-- Use the Inter font from Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <!-- Load Tailwind CSS from CDN for styling -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Awesome for social media icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            cursor: auto;
+        }
+        /* Styling for the custom message box */
+        .message-box {
+            position: fixed;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            background-color: #fff;
+            padding: 2rem;
+            border-radius: 1rem;
+            box-shadow: 0 10px 15px rgba(0, 0, 0, 0.1);
+            z-index: 10000;
+            text-align: center;
+            opacity: 0;
+            visibility: hidden;
+            transition: opacity 0.3s, visibility 0.3s;
+        }
+        .message-box.show {
+            opacity: 1;
+            visibility: visible;
+        }
+    </style>
+</head>
+<body class="bg-gradient-to-br from-blue-200 to-purple-200 min-h-screen text-gray-800 flex flex-col">
+
+    <!-- Header and Navigation Bar -->
+    <header class="sticky top-0 z-50 bg-white bg-opacity-80 backdrop-blur-sm shadow-md rounded-b-lg m-4 p-4">
+        <nav class="container mx-auto flex justify-between items-center">
+            <!-- Website Title/Logo -->
+            <a href="#" class="text-2xl font-bold text-gray-900">Swetha S</a>
+            
+            <!-- Navigation Links -->
+            <ul class="flex space-x-6 text-lg font-medium">
+                <li><a href="#home" class="hover:text-purple-600 transition-colors">Home</a></li>
+                <li><a href="#about" class="hover:text-purple-600 transition-colors">About Me</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Main Content Container -->
+    <main class="container mx-auto px-4 py-8 flex-grow">
+
+        <!-- Hero Section with Image Placeholder -->
+        <section id="home" class="flex flex-col items-center justify-center text-center py-16">
+            <!-- Image Placeholder with hover effect -->
+            <div class="w-48 h-48 sm:w-64 sm:h-64 rounded-full overflow-hidden shadow-xl ring-4 ring-white ring-opacity-60 mb-8 transition-all duration-300 transform hover:scale-110 hover:shadow-2xl hover:ring-purple-300">
+                <img src="image.jpeg" alt="Placeholder for a personal photo" class="w-full h-full object-cover">
+            </div>
+            
+            <!-- Main Heading with Name -->
+            <h1 class="text-5xl sm:text-6xl font-extrabold text-gray-900 mb-4 transition-colors duration-300 hover:text-pink-500">Swetha S</h1>
+            
+            <!-- Personal Tagline -->
+            <p class="text-xl sm:text-2xl font-medium text-gray-600 max-w-2xl">
+                A data science student with a passion to become a full stack developer.
+            </p>
+        </section>
+
+        <!-- About Me Section -->
+        <section id="about" class="bg-white bg-opacity-50 p-8 rounded-lg shadow-lg mb-8 transition-all duration-300 transform hover:scale-105 hover:shadow-2xl hover:border-2 hover:border-purple-300">
+            <h2 class="text-3xl font-semibold text-center mb-4 text-gray-800">About Me</h2>
+            <p class="text-lg text-gray-700 text-center mb-6">
+                I am a dedicated data science student, always seeking to expand my knowledge and skills. My journey is driven by a profound interest in combining analytical insights with the creative power of full stack development. I am excited to build intuitive and robust applications that solve real-world problems.
+            </p>
+
+            <!-- Skills Section -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 text-center">
+                <div>
+                    <h3 class="text-xl font-semibold mb-2 text-gray-800">Programming Skills</h3>
+                    <ul class="list-disc list-inside text-lg text-gray-700 space-y-1 inline-block text-left">
+                        <li>Python</li>
+                        <li>Java</li>
+                        <li>HTML</li>
+                        <li>CSS</li>
+                        <li>JavaScript</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Hobbies Section -->
+            <div class="mt-8">
+                <h3 class="text-xl font-semibold mb-2 text-gray-800">Hobbies</h3>
+                <ul class="list-disc list-inside text-lg text-gray-700 space-y-1 inline-block text-left">
+                    <li>Reading Books</li>
+                    <li>Typing a Code</li>
+                    <li>Watching Movies</li>
+                </ul>
+            </div>
+
+            <!-- Education Section -->
+            <div class="mt-8">
+                <h3 class="text-xl font-semibold mb-2 text-gray-800">Education</h3>
+                <ul class="text-lg text-gray-700 space-y-1 inline-block text-left">
+                    <li><strong>10th - Shri Venkateshwara State Board</strong> - 76% (Year: 2022)</li>
+                    <li><strong>12th - Shri Venkateshwara State Board</strong> - 78% (Year: 2024)</li>
+                </ul>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer Section -->
+    <footer class="bg-gray-900 text-white rounded-t-lg shadow-lg mt-auto p-8">
+        <div class="container mx-auto text-center">
+            <p class="text-gray-500 text-sm mt-4">Email: <a href="mailto:13638ds@2024princescience.in" class="text-purple-400">13638ds@2024princescience.in</a></p>
+            <div class="text-center text-gray-500 text-sm mt-8">
+                &copy; 2024 Swetha S. All rights reserved.
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
